@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Pantry Pilot: Wing Jar">
+  <rect width="512" height="512" rx="112" fill="#3F7D58"/>
+      <g fill="#F2B134">
+        <path d="M186 226 C148 214 108 212 70 222 C98 240 140 250 186 254 Z"/>
+        <path d="M186 262 C150 256 118 258 90 270 C114 284 150 288 186 286 Z" opacity=".9"/>
+        <path d="M186 296 C160 296 136 300 114 312 C136 324 162 324 186 318 Z" opacity=".8"/>
+      </g><g transform="translate(512,0) scale(-1,1)"><g fill="#F2B134">
+        <path d="M186 226 C148 214 108 212 70 222 C98 240 140 250 186 254 Z"/>
+        <path d="M186 262 C150 256 118 258 90 270 C114 284 150 288 186 286 Z" opacity=".9"/>
+        <path d="M186 296 C160 296 136 300 114 312 C136 324 162 324 186 318 Z" opacity=".8"/>
+      </g></g>
+      <path d="M206 176 H306 V196 C306 206 336 214 336 246 V368 A36 36 0 0 1 300 404 H212 A36 36 0 0 1 176 368 V246 C176 214 206 206 206 196 Z" fill="#FFF6E9"/>
+      <clipPath id="jar"><path d="M180 250 H332 V368 A32 32 0 0 1 300 400 H212 A32 32 0 0 1 180 368 Z"/></clipPath>
+      <g clip-path="url(#jar)">
+        <rect x="170" y="352" width="180" height="60" fill="#E4572E"/>
+        <path d="M170 352 Q210 336 256 350 T350 344 V356 H170 Z" fill="#E4572E"/>
+        <rect x="170" y="316" width="180" height="38" fill="#F2B134"/>
+        <path d="M170 318 Q214 300 256 314 T350 306 V320 H170 Z" fill="#F2B134"/>
+        <rect x="170" y="290" width="180" height="28" fill="#3F7D58"/>
+        <path d="M170 292 Q216 276 256 290 T350 284 V296 H170 Z" fill="#3F7D58"/>
+      </g>
+      <path d="M204 236 C204 222 214 214 226 212" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+      <rect x="196" y="140" width="120" height="42" rx="10" fill="#2C5A3F"/>
+      <rect x="196" y="152" width="120" height="6" fill="#1F2A24" opacity=".25"/>
+      <rect x="196" y="166" width="120" height="6" fill="#1F2A24" opacity=".25"/>
+</svg>
